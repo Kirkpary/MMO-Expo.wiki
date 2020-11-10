@@ -5,3 +5,5 @@
 **Oct 30**: Discussed the final revisions to be made on the Milestone 2 paper by 8pm tonight.
 
 **Nov 6**: Sam and Ryan showcased their prototype games: Sam has a single player click-based game while Ryan has a MMO Photon game. Sam and Ryan will work on adding more features to their games. Min and Zexian will start on a Photon tutorial and try to set up their own games.
+
+**Nov 9**: Min has a simple Photon game up and running. Zexian will continue with his Photon tutorial; Sam will work on prototyping the close proximity HUD; Ryan the chat functionality; and Min the teleporting between various virtual worlds.
