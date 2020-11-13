@@ -1,7 +1,8 @@
 
 ### Sprint 1 (Scrum Master: Min)
 
-**Sprint goal**:  To create a simple Photon demonstration game on Unity.&nbsp;&nbsp;
+**Sprint goal**:  To create a simple Photon demonstration game on Unity.
+
 
 **Product log**: Setup Photon networking, create primitive UI that resembles booths, test player movements (WASD and click grid)  
   
