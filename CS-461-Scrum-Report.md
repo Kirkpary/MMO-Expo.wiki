@@ -3,7 +3,7 @@
 
 **Sprint goal**:  To create a simple Photon demonstration game on Unity.
 <br /><br />
-**Product log**: Setup Photon networking, create primitive UI that resembles booths, test player movements (WASD and click grid)
+**Product log**: Setup Photon networking, create primitive UI that resembles booths, test player movements (WASD and click grid), setup a global real-time chat, design a landing lobby UI, test teleporting between virtual worlds
 <br /><br />
 **Member task**: 
 <br />
