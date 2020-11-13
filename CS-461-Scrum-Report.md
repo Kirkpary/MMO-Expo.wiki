@@ -2,7 +2,9 @@
 ### Sprint 1 (Scrum Master: Min)
 
 **Sprint goal**:  To create a simple Photon demonstration game on Unity.
+
 **Product log**: Setup Photon networking, create primitive UI that resembles booths, test player movements (WASD and click grid)
+
 **Member task**: Min: Photon + Hopping between virtual worlds; Ryan: Photon + Real time chat; Sam: Player movements + HUD; Zexian: Photon + Landing lobby UI
 
 **Oct 23**: Discussed revisions to make on the Milestone 2 paper.
