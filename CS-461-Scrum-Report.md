@@ -25,4 +25,4 @@ Zexian: Photon + Landing lobby UI
 <br />
 **Nov 9**: Min has a simple Photon game up and running. Zexian will continue with his Photon tutorial; Sam will work on prototyping the close proximity HUD; Ryan the chat functionality; and Min the teleporting between various virtual worlds.
 <br /><br />
-**Sprint review**: Completed sprint goal of demonstrating Photon networking.
+**Sprint review**: Completed sprint goal of demonstrating Photon networking. We are now clear on which features are functional requirements and which stretch goals. We will aim to implement all of the functional requirements in the following sprints before moving on to stretch goals.
