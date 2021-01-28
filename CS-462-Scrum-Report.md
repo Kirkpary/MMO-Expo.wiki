@@ -13,5 +13,5 @@ Zexian: Avatar selection and models
 **Scrum record:**\
 Jan 11: Discussed what we did during Winter break and what we will be working on during the sprint.\
 Jan 18: Work was slower this week due to other school obligations.\
-Jan 22: Avatar selection has models and gender to chose from, still need minor fixes. The JSON file import script can create new booths. Sam is working on booth UI and camera system.\
+Jan 22: Avatar selection has models and gender to chose from, still need minor fixes. The JSON file import script can create new booths. Sam is working on booth UI and camera system.
 
