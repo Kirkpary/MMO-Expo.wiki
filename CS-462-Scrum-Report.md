@@ -20,6 +20,8 @@ Jan 22: Avatar selection has models and gender to chose from, still need minor f
 # Sprint 4 (Scrum Master: Ryan)
 **Sprint Goal:** Continue improving UI and models
 
+**Product Log:** Incorporate json into booth UI and theme selection. Create worlds that have more detail. Replace placeholder models with some nice ones.
+
 **Member Tasks:**\
 Min: JSON Booths\
 Ryan: Themed Worlds\
@@ -29,6 +31,6 @@ Zexian: Fade Away Logo & New Avatar Models
 **Scrum Record:**\
 Jan 25: JSON finished but the proximity chat is broken. Sam is going to start incorporating the JSON into the booth UI. New characters are finished but buggy. Ryan fixed some UI scaling issues.\
 Jan 28: Sam having trouble merging main into the booth UI branch. New character bugs and proximity chat are fixed. Ryan is starting to work on themed rooms.\
-Jan 29: Zexian is going to start working on a fade away logo. JSON not working on WebGL build, Min will work on a fix.
+Jan 29: Zexian is going to start working on a fade away logo. JSON not working on WebGL build, Min will work on a fix. Min will start making a 3d model for the booths.
 
 **Sprint Review:**
