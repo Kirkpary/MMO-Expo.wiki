@@ -17,3 +17,5 @@ Jan 22: Avatar selection has models and gender to chose from, still need minor f
 
 **Sprint review:** We were very busy during the start of the term but we managed to make some good progress. We have already discussed that the JSON system would take more than one sprint to complete. The avatar selection only needed minor fixes to be completed. We can now focus on making the program look good on the following sprints.
 
+# Sprint 4 (Scrum Master: Ryan)
+**Sprint Goal:** Continue improving UI and models
