@@ -34,5 +34,7 @@ Jan 28: Sam having trouble merging main into the booth UI branch. New character 
 Jan 29: Zexian is going to start working on a fade away logo. JSON not working on WebGL build, Min will work on a fix. Min will start making a 3d model for the booths.\
 Feb 1: Min fixed JSON. Zexian added logo splash screen. Ryan finished beach theme.\
 Feb 5: Zexian good progress on booth search. Sam booth UI is pretty much done. Working on disabling and re-enabling. Ryan finished booth spawn points and loading scene from JSON. Min finished booth model but player is going through it.\
+Feb 8: Zexain added search filter just need to load data from JSON and add teleport. Ryan added world list JSON file so new worlds can be added easily.\
+Feb 11: Zexian got search to get info from JSON static booth list and added description and image to JSON helper. Ryan finished the themed scenes branch with scenes generated using World Machine, JSON worlds, and JSON scenes. Sam added booth UI to the new booths.
 
 **Sprint Review:**
