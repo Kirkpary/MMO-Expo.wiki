@@ -37,7 +37,7 @@ Feb 5: Zexian good progress on booth search. Sam booth UI is pretty much done. W
 Feb 8: Zexain added search filter just need to load data from JSON and add teleport. Ryan added world list JSON file so new worlds can be added easily.\
 Feb 11: Zexian got search to get info from JSON static booth list and added description and image to JSON helper. Ryan finished the themed scenes branch with scenes generated using World Machine, JSON worlds, and JSON scenes. Sam added booth UI to the new booths.
 
-**Sprint Review:** Made great progress on improving the look of the worlds. Most if not all placeholder models have been replaced. All of the functional requirements are almost complete.
+**Sprint Review:** Made great progress on improving the look of the worlds. Most of the placeholder models have been replaced. All of the functional requirements are almost complete.
 
 # Sprint 5 (Scrum Master: Min)
 **Sprint Goal:** Continue working on UI + Polish booth search functionality
