@@ -45,14 +45,14 @@ Feb 11: Zexian got search to get info from JSON static booth list and added desc
 **Product Log:** Add images to the booth search functionality. Show booth names and team names on the Booth model. Add more themed rooms for selection.
 
 **Member Tasks:**\
-Min: Show Booth Name\
+Min: Show Booth Name, Portal lobby\
 Ryan: More Themed Worlds\
 Sam: Booth UI\
 Zexian: Image to Booth Search
 
 **Scrum Record:**\
 Feb 15: Zexian fixed the bug of not being able to move the character when you have the Booth search panel open. Min started working on showing the Booth names.\
-Feb 19: \
+Feb 19: Min has a PR up on showing the Booth names. Ryan will work on making more themed worlds. Sam is working on incorporating images into the Booth HUD.\
 Feb 22: \
 Feb 26: \
 Mar 1: \
