@@ -54,7 +54,7 @@ Zexian: Image to Booth Search
 Feb 15: Zexian fixed the bug of not being able to move the character when you have the Booth search panel open. Min started working on showing the Booth names.\
 Feb 19: Min has a PR up on showing the Booth names. Ryan will work on making more themed worlds. Sam is working on incorporating images into the Booth HUD.\
 Feb 22: Min will enlarge the booth name font by editing the booth model prefab. Zexian provided two options for booth search teleportation: walking there and teleporting there. The group selected the latter. Ryan created a new mountain valley scene.\
-Feb 26: \
+Feb 26: Sam is going to merge Main into his current branch and will be done soon. Zexian and Min worked on fixing issues pertaining to their PRs. Ryan helped with Zexian's and Min's fixes.\
 Mar 1: \
 Mar 5: 
 
