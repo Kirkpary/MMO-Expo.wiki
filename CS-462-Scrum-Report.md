@@ -58,4 +58,4 @@ Feb 26: Sam is going to merge Main into his current branch and he will have a PR
 Mar 1: Min will start on redesigning the room selection page to have portals. Zexian will look into incorporating new characters for character selection. Sam has texture loaded to the booth HUD. Ryan will create a forest scene.\
 Mar 5: Min started on the portal selection page. Zexian started on the character assets pack but the animations are odd. Ryan completed a forest scene. Sam has a PR up for the Booth HUD.
 
-**Sprint Review:** 
+**Sprint Review:** We polished a couple of key UI features such as the booth search functionality, booth name UI, and booth HUD. We will continue to create more virtual world scene options.
