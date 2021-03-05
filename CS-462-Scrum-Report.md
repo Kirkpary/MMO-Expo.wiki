@@ -56,6 +56,6 @@ Feb 19: Min has a PR up on showing the Booth names. Ryan will work on making mor
 Feb 22: Min will enlarge the booth name font by editing the booth model prefab. Zexian provided two options for booth search teleportation: walking there and teleporting there. The group selected the latter. Ryan created a new mountain valley scene.\
 Feb 26: Sam is going to merge Main into his current branch and he will have a PR up soon. Zexian and Min worked on fixing issues pertaining to their PRs. Ryan helped with Zexian's and Min's fixes.\
 Mar 1: Min will start on redesigning the room selection page to have portals. Zexian will look into incorporating new characters for character selection. Sam has texture loaded to the booth HUD. Ryan will create a forest scene.\
-Mar 5: 
+Mar 5: Min started on the portal selection page. Zexian started on the character assets pack but the animations are odd. Ryan completed a forest scene. Sam has a PR up.
 
 **Sprint Review:** 
