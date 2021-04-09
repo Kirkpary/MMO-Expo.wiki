@@ -1,5 +1,5 @@
 
-### Sprint 1 (Scrum Master: Min)
+# Sprint 1 (Scrum Master: Min)
 
 **Sprint goal**:  To create a simple Photon demonstration game on Unity.
 <br /><br />
@@ -27,7 +27,7 @@ Zexian: Photon + Landing lobby UI
 <br /><br />
 **Sprint review**: Completed sprint goal of demonstrating Photon networking. We are now clear on which features are functional requirements and which stretch goals. We will aim to implement all of the functional requirements in the following sprints before moving on to stretch goals.
 
-### Sprint 2 (Scrum Master: Sam)
+# Sprint 2 (Scrum Master: Sam)
 
 **Sprint goal**:  To have all functional requirements in at least a prototype stage.
 <br /><br />
