@@ -18,3 +18,20 @@ Zexian: Character models and animation
 **Apr 23**: Min put in a pull request for the skyboxes.Ryan has almost finished his work with the UI. Zexian has the animations working, there is just a few small bugs with the camera that need to be fixed. Sam put in a pull request for the UI animation which has a couple of potential issues that users can create that need to be looked into for a solution. 
 
 **Sprint Review:** Nearly every core feature has been finished and the remaining tasks are small things to make the game look or feel better. Character models and animation is nearing completion and there are a few bugs left to fix.
+
+# Sprint 6 (Scrum Master: Ryan)
+**Sprint Goal:** Finish cleaning up code for the expo. Tasks are mostly bug fixes and small features for extra polish.
+
+**Product Log:** Add animations to the UI, portal shaders, add new character models with animation, disable direct messaging in chat.
+
+**Member Tasks:**\
+Min: Portal Shaders, Web Page document\
+Ryan: Disable direct messaging in chat, Fix lighting\
+Sam: UI animation, Booth Proximity Triggers\
+Zexian: Character models and animation
+
+**Scrum Record:**\
+**May 3**: Min is going to start working on the portal shaders. Zexian is continuing work on the new characters. Sam is adding more UI animations. Ryan is going to disable direct messaging in the chat.
+**May 10**: Min started working on the web page document due May 14. The portal shaders Min were working on caused too many problems with the existing materials, so we decided to drop the shaders. Sam is adding triggers to booths for text prompts. Ryan finished fixing the lighting on the new Unity version.
+**May 14**: Min finished Web Page document. Zexian got characters working, but having trouble getting clothes to transfer to the lobby/worlds. Ryan will disable direct messaging for expo later today.
+**May 17**: Min will start writing a more detailed readme on github. Zexian is working on loading the character selection into the photon rooms. Sam is working on booth triggers and adding more characters to make the scene look more active. Ryan disabled the direct messaging in chat and put up a pull request for the lighting fix.
