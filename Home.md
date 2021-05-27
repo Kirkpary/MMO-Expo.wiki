@@ -1,1 +1,1 @@
-Welcome to the CS461MMO-Expo wiki!
+Welcome to the MMO-Expo wiki!
